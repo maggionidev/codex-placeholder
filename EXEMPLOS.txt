@@ -1,0 +1,34 @@
+Preparação:
+EXECUTE: ETAPA 00
+Projeto: [nome, descrição e público]
+Objetivos e ambições: [resultados e evolução desejada]
+Escopo e restrições: [funcionalidades, limites e requisitos]
+Contexto disponível: [tecnologias, versão, arquitetura e referências]
+
+Abertura do agente após a solicitação da etapa 00:
+
+**Tarefa** — Preparar o projeto, documentar a visão e os requisitos e planejar as etapas iniciais.
+
+**Modelo recomendado** — Leve.
+
+**Justificativa** — A preparação deste projeto parte de requisitos claros e de uma estrutura simples.
+
+Vou organizar a documentação e validar a estrutura dentro do escopo da etapa 00.
+
+Solicitar uma etapa:
+EXECUTE: ETAPA 01
+
+Solicitar uma etapa com uma preferência de nível (opcional):
+EXECUTE: ETAPA 01 — MODELO: MÉDIO
+
+Aprovar (sem merge):
+APROVADO: ETAPA 01
+
+Autorizar integração da revisão aprovada:
+AUTORIZO MERGE: ETAPA 01
+
+Rejeitar:
+REJEITADO: ETAPA 01. [Problema observado e comportamento esperado.]
+
+Consultar/retomar:
+RETOMAR

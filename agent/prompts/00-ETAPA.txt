@@ -1,0 +1,15 @@
+ETAPA 00 — Preparação (sem implementar funcionalidades)
+
+OBJETIVO
+Definir visão, requisitos, arquitetura inicial, tecnologias e etapas com base no pedido e na estrutura real.
+
+ESCOPO
+- Inspecionar arquivos existentes e ambiente relevante; preservar conteúdo do usuário.
+- Preencher PROJECT_VISION, requisitos, arquitetura, tecnologias e roadmap. Identificar fonte oficial de versão e lacunas, sem inventar dados.
+- Definir estratégia de testes e compatibilidade; verificar MCP somente se aplicável.
+- Preparar Git, base/branch e estrutura mínima se inexistentes. Criar apenas arquivos necessários. Preparar prompts numerados a partir de 01 como propostas para aprovação.
+
+CRITÉRIOS
+Visão e plano apresentados para confirmação, lacunas claras, estrutura coerente, verificações pertinentes registradas, nenhuma funcionalidade implementada.
+
+Siga AGENTS.md. Este prompt não é autorização.

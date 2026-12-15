@@ -1,0 +1,6 @@
+1. Crie e clone um repositório com Use this template ou extraia o ZIP; preserve arquivos existentes.
+2. Abra no Codex a raiz com AGENTS.md. Use EXEMPLOS.txt para solicitar a etapa 00.
+3. O agente informa a tarefa, o nível recomendado e a justificativa antes de seguir com a execução autorizada.
+4. Revise a entrega; aprove ou rejeite. Autorize merge somente depois da aprovação (pode combinar ambos na mesma mensagem).
+5. Autorize a próxima etapa numerada. Em outro chat, use RETOMAR para consultar o estado.
+Regras completas: AGENTS.md. Política detalhada: agent/CONTEXT_POLICY.md (consulta seletiva).

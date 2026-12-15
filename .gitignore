@@ -1,0 +1,20 @@
+# Sistema e arquivos temporários
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*~
+# Segredos locais (adaptar ao projeto)
+.env
+.env.*
+!.env.example
+# Caches e ambientes locais
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+# Distribuições geradas; preservar diretório
+/dist/*
+!/dist/.gitkeep
+# Acrescentar regras específicas da tecnologia na etapa 00.

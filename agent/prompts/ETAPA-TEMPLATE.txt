@@ -1,0 +1,12 @@
+MODELO NÃO EXECUTÁVEL — Copie para NN-ETAPA.txt (01 em diante).
+ETAPA [NN] — [Título]
+
+Objetivo: [resultado esperado]
+Dependências: [etapas, requisitos e pré-condições]
+Escopo: [funcionalidades/módulos afetados]
+Restrições / fora de escopo: [limites]
+Critérios de aceitação: [condições verificáveis]
+Validação: [testes focais, dependências, riscos e roteiro manual se necessário]
+Entrega: [artefatos/evidências específicas, se houver]
+
+Siga AGENTS.md. Este modelo não autoriza execução.
